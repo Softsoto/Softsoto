@@ -46,7 +46,7 @@ Me gusta el software <b>local</b>, que funciona sin servidores ni cuentas, <b>bi
 
 ### Lo nuevo · diciembre 2026
 
-**[Sotos Web 3.11](https://github.com/Softsoto/SotosWeb/releases/tag/v3.11.0)** · <sub>vuelve a ser MIT</sub>: todo el código otra vez abierto, administrador de discos para NAS (RAID, carpetas por SMB y SFTP, instantáneas y copias), estilos Clásico, Moderno y Studio, transparencias, 18 fondos en 4K, cada app adaptada al celular y SDK 1.1. En camino: Moderno con fotos en 4K como tema principal, Convertidor, Autenticador, Grabadora, DNS dinámico y una [línea de tiempo](https://github.com/Softsoto/SotosWeb/blob/main/docs/LINEA-DE-TIEMPO.md) del diseño desde el primer día.
+**[Sotos Web 3.11](https://github.com/Softsoto/SotosWeb/releases/tag/v3.11.0)** · <sub>vuelve a ser MIT</sub>: todo el código otra vez abierto, administrador de discos para NAS (RAID, carpetas por SMB y SFTP, instantáneas y copias), estilos Clásico, Moderno y Studio, transparencias, 18 fondos en 4K, cada app adaptada al celular y SDK 1.1. En camino: Moderno con **Ondas**, un fondo 4K propio, como tema principal, Convertidor, Autenticador, Grabadora, DNS dinámico y una [línea de tiempo](https://github.com/Softsoto/SotosWeb/blob/main/docs/LINEA-DE-TIEMPO.md) del diseño desde el primer día.
 
 ### Lo nuevo · noviembre 2026
 

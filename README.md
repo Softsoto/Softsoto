@@ -36,13 +36,17 @@ Me gusta el software <b>local</b>, que funciona sin servidores ni cuentas, <b>bi
 
 <p align="center">
   <img src="images/icons/sotos-web.svg" width="56" height="56" alt=""><br>
-  <a href="https://github.com/Softsoto/SotosWeb"><b>Sotos Web</b></a>: un ordenador completo dentro del navegador, con archivos en la nube, Word, Excel y PowerPoint, correo, WhatsApp, calendario, mundos compartidos, bóveda cifrada y su propia identidad visual. Código abierto (MIT) y un homenaje a inevio.
+  <a href="https://github.com/Softsoto/SotosWeb"><b>Sotos Web</b></a>: un ordenador completo dentro del navegador, con archivos en la nube, Word, Excel y PowerPoint, correo, WhatsApp, calendario, mundos compartidos, bóveda cifrada, administrador de discos para NAS y su propia identidad visual. Código abierto (MIT) y un homenaje a inevio.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Softsoto/SotosWeb"><img src="https://img.shields.io/badge/Sotos%20Web-v3.3-c4532f?style=for-the-badge" alt="Sotos Web 3.0"></a>
+  <a href="https://github.com/Softsoto/SotosWeb/releases/latest"><img src="https://img.shields.io/github/v/release/Softsoto/SotosWeb?label=Sotos%20Web&color=c4532f&style=for-the-badge" alt="Última versión de Sotos Web"></a>
   <img src="https://img.shields.io/badge/Licencia-MIT-4f7a3a?style=for-the-badge" alt="MIT">
 </p>
+
+### Lo nuevo · diciembre 2026
+
+**[Sotos Web 3.11](https://github.com/Softsoto/SotosWeb/releases/tag/v3.11.0)** · <sub>vuelve a ser MIT</sub>: todo el código otra vez abierto, administrador de discos para NAS (RAID, carpetas por SMB y SFTP, instantáneas y copias), estilos Clásico, Moderno y Studio, transparencias, 18 fondos en 4K, cada app adaptada al celular y SDK 1.1.
 
 ### Lo nuevo · noviembre 2026
 
@@ -57,7 +61,7 @@ Me gusta el software <b>local</b>, que funciona sin servidores ni cuentas, <b>bi
 </tr>
 </table>
 
-**También se actualizaron:** [Sotos Web 3.2](https://github.com/Softsoto/SotosWeb) (Cine, Fotos, unidad de red, videollamadas, app para celular) · [SotoDM 0.8.1](https://github.com/Softsoto/SotoDM) (MEGA y megaup.net con carpetas, claves cifradas) · [SOTO PLAYER](https://github.com/Softsoto/SotoPlayer) (conversión a MP4/MKV) · y una vitrina para [RastroFacial](https://github.com/Softsoto/RastroFacial).
+**También se actualizaron:** [SotoDM 0.8.1](https://github.com/Softsoto/SotoDM) (MEGA y megaup.net con carpetas, claves cifradas) · [SOTO PLAYER](https://github.com/Softsoto/SotoPlayer) (conversión a MP4/MKV) · y una vitrina para [RastroFacial](https://github.com/Softsoto/RastroFacial).
 
 > Cada repositorio es una **presentación**: capturas, cómo se usa y cómo funciona por dentro. El código vive en repositorios privados, salvo Sotos Web, que es de código abierto.
 
@@ -86,7 +90,7 @@ Me gusta el software <b>local</b>, que funciona sin servidores ni cuentas, <b>bi
 
 | | Proyecto | Qué hace | Versión | Lo último |
 |:-:|---|---|:-:|---|
-| <img src="images/icons/sotos-web.svg" width="36" height="36" alt=""> | [**Sotos Web**](https://github.com/Softsoto/SotosWeb)<br><sub>React · Node.js · SQLite · Docker</sub> | Ordenador en la nube: escritorio con ventanas, archivos reales, Office, correo, WhatsApp, mundos compartidos y bóveda cifrada, en cualquier navegador. | `v3.3`<br><sub>Estable</sub> | Asistente de instalación para computador, hosting o NAS, con tema oscuro y presentación. |
+| <img src="images/icons/sotos-web.svg" width="36" height="36" alt=""> | [**Sotos Web**](https://github.com/Softsoto/SotosWeb)<br><sub>React · Node.js · SQLite · Docker</sub> | Ordenador en la nube: escritorio con ventanas, archivos reales, Office, correo, WhatsApp, mundos compartidos y bóveda cifrada, en cualquier navegador. | `v3.11.0`<br><sub>Estable</sub> | Vuelve a ser MIT: administrador de discos para NAS, estilos Moderno y Studio, fondos 4K y apps adaptadas al celular. |
 | <img src="images/icons/comanda.svg" width="36" height="36" alt=""> | [**Comanda**](https://github.com/Softsoto/comanda)<br><sub>Next.js 16 · TypeScript · PostgreSQL</sub> | Menú digital gratis para pequeños negocios: el cliente arma su pedido desde el celular y llega por WhatsApp. | `v1.0`<br><sub>Funcional</sub> | Multi-comercio con panel, reportes, cupones y código QR. |
 | <img src="images/icons/crm-personal.svg" width="36" height="36" alt=""> | [**CRM Personal**](https://github.com/Softsoto/CRM-Personal)<br><sub>React · TypeScript · PHP · SQLite</sub> | Panel personal cifrado de extremo a extremo: credenciales, 2FA, finanzas, vivienda, reportes crediticios y documentos. | `v3.0.0`<br><sub>Funcional</sub> | Reconstruido: conocimiento cero, diseño nuevo, hosting, NAS o Windows. |
 | <img src="images/icons/epic-intelligence.svg" width="36" height="36" alt=""> | [**Epic Intelligence**](https://github.com/Softsoto/epic-intelligence)<br><sub>HTML · JavaScript</sub> | Convierte el PDF de exportación de datos de una cuenta de Epic Games en un panel claro, todo en el navegador. | `v1.2`<br><sub>Funcional</sub> | Interfaz en español e inglés. |

@@ -48,6 +48,8 @@ Me gusta el software <b>local</b>, que funciona sin servidores ni cuentas, <b>bi
 
 **[Sotos Web 3.11](https://github.com/Softsoto/SotosWeb/releases/tag/v3.11.0)** · <sub>vuelve a ser MIT</sub>: todo el código otra vez abierto, administrador de discos para NAS (RAID, carpetas por SMB y SFTP, instantáneas y copias), estilos Clásico, Moderno y Studio, transparencias, 18 fondos en 4K, cada app adaptada al celular y SDK 1.1. En camino: Moderno con **Ondas**, un fondo 4K propio, como tema principal, Convertidor, Autenticador, Grabadora, DNS dinámico y una [línea de tiempo](https://github.com/Softsoto/SotosWeb/blob/main/docs/LINEA-DE-TIEMPO.md) del diseño desde el primer día.
 
+**[Comix 5](https://github.com/Softsoto/Comix)** · <sub>nuevo, código abierto</sub>: el visor de cómics clásico de Pontus Ekberg, reescrito en Rust para los equipos de hoy, con [descarga portable para Windows](https://github.com/Softsoto/Comix/releases/latest).
+
 ### Lo nuevo · noviembre 2026
 
 <table>
@@ -61,9 +63,9 @@ Me gusta el software <b>local</b>, que funciona sin servidores ni cuentas, <b>bi
 </tr>
 </table>
 
-**También se actualizaron:** [SotoDM 0.8.1](https://github.com/Softsoto/SotoDM) (MEGA y megaup.net con carpetas, claves cifradas) · [SOTO PLAYER](https://github.com/Softsoto/SotoPlayer) (conversión a MP4/MKV) · y una vitrina para [RastroFacial](https://github.com/Softsoto/RastroFacial).
+**También se actualizaron:** [SotoDM 0.8.1](https://github.com/Softsoto/SotoDM) (MEGA y megaup.net con carpetas, claves cifradas) · [SOTO PLAYER](https://github.com/Softsoto/SotoPlayer) (conversión a MP4/MKV).
 
-> Cada repositorio es una **presentación**: capturas, cómo se usa y cómo funciona por dentro. El código vive en repositorios privados, salvo Sotos Web, que es de código abierto.
+> Cada repositorio es una **presentación**: capturas, cómo se usa y cómo funciona por dentro. El código vive en repositorios privados, salvo Sotos Web, Comix y Comanda, que tienen el código publicado.
 
 ### Aplicaciones de escritorio
 
@@ -84,6 +86,7 @@ Me gusta el software <b>local</b>, que funciona sin servidores ni cuentas, <b>bi
 | <img src="images/icons/soto.svg" width="36" height="36" alt=""> | [**SOTO**](https://github.com/Softsoto/SOTO)<br><sub>C# · .NET 10 · WPF · AES-256-GCM</sub> | Comprime, cifra y esconde archivos dentro de canciones e imágenes, o los guarda en un expediente .soto verificable. Sucesor de [SSA Studio](https://github.com/Softsoto/SSA-Studio). | `v2.0.0`<br><sub>Funcional</sub> | Motor de compresión SOTO-M y esteganografía sin firma visible. |
 | <img src="images/icons/sotodrivers.svg" width="36" height="36" alt=""> | [**SotoDrivers**](https://github.com/Softsoto/SotoDrivers)<br><sub>C# · .NET 10 · WPF</sub> | Escanea, actualiza, respalda y repara drivers usando solo Windows Update y los catálogos de Lenovo, Dell y HP. | `v0.1.0`<br><sub>En desarrollo</sub> | Primera versión: escaneo, respaldos, Game Boost y reparar. |
 | <img src="images/icons/software-identity-platform.svg" width="36" height="36" alt=""> | [**Software Identity Platform**](https://github.com/Softsoto/SoftwareIdentityPlatform)<br><sub>C17 · Win32 · SQLite · Ed25519</sub> | Migra la identidad de programas propios con simulación y rollback, y construye licencias de software firmadas. | `v1.0.0`<br><sub>Funcional</sub> | Primera versión: dos aplicaciones, 45 pruebas automáticas. |
+| <img src="images/icons/comix.svg" width="36" height="36" alt=""> | [**Comix**](https://github.com/Softsoto/Comix)<br><sub>Rust · egui</sub> | Visor de cómics CBZ, CBR, CB7 y CBT con doble página, modo manga, lupa y biblioteca. Comix clásico reescrito en Rust. | `v5.0.0`<br><sub>Código abierto (GPL)</sub> | Reescrito en Rust, portable y con 16 idiomas. |
 | <img src="images/icons/transcriptor.svg" width="36" height="36" alt=""> | [**Transcriptor de Audio**](https://github.com/Softsoto/Transcriptor-Audio)<br><sub>Python · Whisper</sub> | Convierte audio y video a texto con Whisper, en tu propio equipo y sin enviar nada a la nube. | `v1.0`<br><sub>Estable</sub> | Selección de modelo y progreso en vivo. |
 
 ### Web y herramientas en el navegador
@@ -118,7 +121,6 @@ Me gusta el software <b>local</b>, que funciona sin servidores ni cuentas, <b>bi
 | <img src="images/icons/limpiador-metadatos.svg" width="36" height="36" alt=""> | [**Limpiador de metadatos**](https://github.com/Softsoto/LimpiadorMetadatos)<br><sub>Python</sub> | Elimina de imágenes, documentos de Office y PDF los datos ocultos como autor, fechas y ubicación GPS. | `v1.0`<br><sub>Funcional</sub> | Limpia imágenes, Office y PDF, también por carpetas. |
 | <img src="images/icons/amazon-tracker.svg" width="36" height="36" alt=""> | [**Amazon Price Tracker**](https://github.com/Softsoto/AmazonPriceTracker)<br><sub>Python · BeautifulSoup</sub> | Vigila precios de Amazon y avisa por WhatsApp cuando un producto baja de tu precio objetivo. | `v1.0`<br><sub>Funcional</sub> | Aviso por WhatsApp sin repetir el mismo precio. |
 | <img src="images/icons/ddns-remoto.svg" width="36" height="36" alt=""> | [**DDNS para escritorio remoto**](https://github.com/Softsoto/DdnsEscritorioRemoto)<br><sub>PowerShell · Cloudflare API</sub> | Mantiene un dominio apuntando a una IP dinámica para llegar a un equipo por escritorio remoto. | `v1.0`<br><sub>Funcional</sub> | Actualiza el registro solo cuando cambia la IP. |
-| <img src="images/icons/rastrofacial.svg" width="36" height="36" alt=""> | [**RastroFacial**](https://github.com/Softsoto/RastroFacial)<br><sub>Python · FastAPI · ONNX</sub> | Ayuda a una persona a encontrar y pedir que retiren sus fotos publicadas, siempre con su autorización firmada. | `v2.6`<br><sub>Uso privado</sub> | Búsquedas reanudables y revisión de vídeos señalados. |
 
 ### Juegos y mods
 
